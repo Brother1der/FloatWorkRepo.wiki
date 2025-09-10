@@ -9,4 +9,8 @@ The float's issue before was having to take the float apart to change code, etc.
 * **SSID** - LoremIpsum
 > * **PASSWORD** - LoremIpsum
 * **TIMEZONE** - LoremIpsum
-* **KEYBOARD LAYOUT** - US 
+* **KEYBOARD LAYOUT** - US
+> _These are placeholders for rn_
+
+***
+
