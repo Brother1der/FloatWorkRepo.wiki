@@ -13,3 +13,8 @@ The one of float's issues before was having to take the float apart to change co
 
 ***
 
+## **Things We Used With the Pi**
+Using the Raspberry Pi, I wanted to optimize connections(?) with the needs of the float. I'm going to try to compress the hardware as much as possible.
+* **RADIO** - I don't know what we currently have for the RFM9x, so this may be the one we currently have or a new HAT module.
+* **MOTOR CONTROLLER** - Since the Pi doesn't come with a built-in motor driver, we need to use a separate piece of hardware, so we're gonna pick up a HAT module.
+* **PI** - idk what pi we have just yet
